@@ -1,4 +1,3 @@
-# Swagger Codegen
 Swagger codegen is a CLI tool that generates client library code for different languages.
 
 I prefer to use local snapshot build with latest code which has more fixes. My local builds can be found at https://drive.google.com/open?id=0BxzF0o6TB4HgRGFPb2dvSF9uOEE
