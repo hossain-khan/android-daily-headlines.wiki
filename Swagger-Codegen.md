@@ -8,6 +8,12 @@ Codegen for NYTimes - http://developer.nytimes.com/
 ### OpenAPI Spec 
  * Top Stories V2 - https://developer.nytimes.com/top_stories_v2.json/swagger.json
 
+####Java Retrofit Based
 ```
 java -jar swagger-codegen-cli-v2.3.0-local-snapshot-20160919.jar generate --input-spec swagger-ny-times-top-stories.json --lang java --library retrofit2 --output nytimes-client
+```
+
+####Java Retrofit2 with RxJava
+```
+java -jar swagger-codegen-cli-v2.3.0-local-snapshot-20160919.jar generate --input-spec swagger-ny-times-top-stories.json --lang java --library retrofit2 -DuseRxJava=true --output nytimes-client-rxjava
 ```
