@@ -1,8 +1,7 @@
 Welcome to the android-daily-headlines wiki!
 
 Here are list of useful links
-* [Codegen](../Swagger-Codegen) - Building OpenAPI Specification based library
-
+* [Codegen](https://github.com/amardeshbd/android-daily-headlines/wiki/Swagger-Codegen) - Building OpenAPI Specification based library
 
 
 ## News Sources
