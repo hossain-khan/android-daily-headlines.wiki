@@ -5,6 +5,7 @@ Creative Art
 * Get vector based material icons - https://materialdesignicons.com/
 * Google's official material icons - https://material.io/icons/
 * Copy & Paste unicode emoji - http://emojipedia.org/
+* Material Color Palette- https://material.google.com/style/color.html
 
 Graphics Tools
 ----------------
